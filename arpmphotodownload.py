@@ -35,7 +35,7 @@ for site in sites:
             response = requests.get(page, headers=headers)
             response.raise_for_status()
         except requests.exceptions.RequestException as e:
-            print(f"Error fetting the page: {e}")
+            print(f"Error getting the page: {e}")
             continue
 
         pagesoup = BeautifulSoup(response.text, "html.parser")
